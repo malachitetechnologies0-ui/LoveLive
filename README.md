@@ -1,24 +1,18 @@
-# LoveLive Mobile UI
+# LoveLive Flutter UI
 
-Dark premium React Native Expo UI prototype for the LoveLive onboarding flow.
+Dark premium Flutter UI prototype for the LoveLive onboarding flow.
 
 ## Flow
 
-Splash -> Login -> OTP -> Add Photo -> Basic Details -> Interests & Languages -> Profile Complete -> Home
+Splash -> Login -> OTP -> Add Photo -> Basic Details -> Interests & Languages -> Complete Profile -> Home
 
 ## Run
 
-Install dependencies, then start Expo:
+Install Flutter, then run:
 
 ```bash
-npm install
-npm run start
+flutter pub get
+flutter run
 ```
 
-For browser preview:
-
-```bash
-npm run web
-```
-
-The UI uses local mock data only. Authentication, OTP delivery, uploads, chat, and live features are visual placeholders.
+This is frontend UI only. Authentication, OTP delivery, uploads, live, chat, and backend features are visual placeholders.
